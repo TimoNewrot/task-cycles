@@ -4,11 +4,11 @@
   и верните итоговый результат.
 */
 export function rangeSum(start, end) {
-    const start = Math.min(a, b);
-    const end = Math.max(a, b);
+    const min = Math.min(start, end);
+    const max = Math.max(start, end);
     let sum = 0;
 
-    for (let i = start; i <= end; i++) {
+    for (let i = min; i <= max; i++) {
         if (i % 2 === 0) {
             sum += i;
         }
@@ -48,7 +48,6 @@ export function symbolsReplace(message) {
     let index = 0;
 
     do {
-        // 1-based position: every 3rd character (positions 3, 6, 9...)
         if ((index + 1) % 3 === 0) {
             result += '_';
         } else {
