@@ -24,7 +24,7 @@ export function rangeSum(start, end) {
 */
 export function iterationCount(a) {
     let count = 0;
-    let value = n;
+    let value = a;
 
     while (value > 0.1) {
         value /= 2;
@@ -40,8 +40,8 @@ export function iterationCount(a) {
   и верните итоговый результат.
 */
 export function symbolsReplace(message) {
-    if (!str) {
-        return str;
+    if (!message) {
+        return message;
     }
 
     let result = '';
@@ -51,10 +51,10 @@ export function symbolsReplace(message) {
         if ((index + 1) % 3 === 0) {
             result += '_';
         } else {
-            result += str[index];
+            result += message[index];
         }
         index++;
-    } while (index < str.length);
+    } while (index < message.length);
 
     return result;
 }
